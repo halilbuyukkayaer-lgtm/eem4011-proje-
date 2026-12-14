@@ -40,6 +40,7 @@ export APNEA_DATA_DIR=/verinin/tam/yolu
 .venv/bin/python denemeler/27_edr_birlestirme_dogrulama.py
 .venv/bin/python denemeler/28_edr_kalite_agirlikli_fusion_test.py
 .venv/bin/python kod/11_juri_solunum_sekilleri.py
+.venv/bin/python kod/12_son_model_guven_araligi.py
 ```
 
 Ara hesap dosyaları `veri/`, yeni jüri şekilleri `sonuclar/` klasöründe oluşturulur. `data/`, `veri/` ve `.venv/` yereldir; GitHub'ın tarayıcıdan dosya yükleme ekranında bu klasörler seçilmez.

@@ -1,0 +1,7 @@
+a01: ham=29943, süzülmüş=29939
+a02: ham=51359, süzülmüş=42661
+a03: ham=34130, süzülmüş=34135
+c01: ham=27759, süzülmüş=27723
+c02: ham=32245, süzülmüş=32213
+a02 en büyük fark: dakika 462; ham=129, süzülmüş=75
+İlk 10 s: ham=23, süzülmüş=13
