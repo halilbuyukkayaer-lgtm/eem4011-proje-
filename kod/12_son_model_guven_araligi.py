@@ -98,7 +98,13 @@ def process(rec):
                   and 40<=count<=200 and valid.sum()>=30 and rejected<=.2)
         if clean[m]:
             rpeaks=peaks[1:][take][valid]
-            base[m]=[np.mean(rv)*1000,np.sqrt(np.mean(np.diff(rv)**2))*1000,
+            # İki RR değeri yalnız özgün dizide de ardışıksa RMSSD'ye girer.
+            adjacent=valid[:-1]&valid[1:]
+            if adjacent.sum()<29:
+                clean[m]=False
+                continue
+            rmssd=np.sqrt(np.mean(np.diff(r)[adjacent]**2))*1000
+            base[m]=[np.mean(rv)*1000,rmssd,
                      np.std(peak_signal[rpeaks]),np.std(rv)*1000]
 
     beat_t=[];amp=[];area=[]
@@ -181,6 +187,7 @@ result = {
     "windows": int(len(y)),
     "validation": "Kişi bazlı 5 katlı GroupKFold; kat dışı tahminler",
     "bootstrap": "24 kişi grubu, 1000 tekrar, tohum 0, yüzdelik yöntem",
+    "rmssd_definition": "Yalnız özgün RR dizisinde ardışık ve ikisi de 0.3-2.0 s içinde olan en az 29 çift",
     "BA": ba,
     "BA_95_CI": ba_ci,
     "F1": f1,
