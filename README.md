@@ -2,6 +2,16 @@
 
 Bu projede PhysioNet Apnea-ECG kayıtlarında ham ve 5–20 Hz süzülmüş R tepeleri karşılaştırılmış; dakika bazında SDNN ve `ln(SDNN/RMSSD)` eşik kuralları ile lojistik regresyon modelleri kişi bazlı çapraz doğrulamayla değerlendirilmiştir.
 
+## Depo rehberi
+
+- [`kod/`](kod/): Ana analiz; makaledeki son karşılaştırma `12_` ve `13_` dosyalarıyla üretilir.
+- [`denemeler/`](denemeler/): Keşif ve yöntem denemeleri; makaledeki son sonuçlarla karıştırılmamalıdır.
+- [`sonuclar/`](sonuclar/): Şekiller ve ham kayıt içermeyen toplu sonuçlar. Kök dizindeki [`sonuclar.csv`](sonuclar.csv) eski bağlantılar çalışsın diye yerinde tutulmuştur; makalenin kesin sayıları `sonuclar/13_makale_ortak_karsilastirma.json` içindedir.
+- [`docs/`](docs/): Görsel doğrulama, jüri şekilleri ve ekran görüntüsü.
+- [`notlar/`](notlar/): Önceki aşamalara ait sayılar ve rapor notları.
+- [`basvurular/`](basvurular/): Eski başvuru taslakları; makale sonucu veya güncel kaynak dosyası değildir.
+- [`proje.md`](proje.md): Ders projesi belgesi.
+
 ## Veri seti
 
 **Apnea-ECG Database v1.0.0:** https://physionet.org/content/apnea-ecg/1.0.0/
