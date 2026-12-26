@@ -1,0 +1,45 @@
+{
+  "records": 34,
+  "person_groups": 24,
+  "windows": 16029,
+  "annotated_minutes": 16579,
+  "excluded_minutes": 550,
+  "annotated_apnea": 6511,
+  "annotated_normal": 10068,
+  "eligible_apnea": 6401,
+  "eligible_normal": 9628,
+  "excluded_apnea": 110,
+  "excluded_normal": 440,
+  "comparison": "Aynı satırlarda ve aynı kişi bazlı beş katta kat dışı tahminler",
+  "selection_note": "QRS alanı özellik kümesi aynı öğrenme kayıtlarındaki önceki keşif karşılaştırmalarından seçildi; güven aralığı seçim belirsizliğini kapsamaz.",
+  "baseline": {
+    "BA": 0.7019707968485138,
+    "F1": 0.6499629355077835,
+    "TP": 4384,
+    "FN": 2017,
+    "TN": 6923,
+    "FP": 2705
+  },
+  "proposed": {
+    "BA": 0.7805666448824891,
+    "F1": 0.7380427343928219,
+    "TP": 4853,
+    "FN": 1548,
+    "TN": 7731,
+    "FP": 1897
+  },
+  "baseline_BA_95_CI": [
+    0.5962807177093803,
+    0.7944813923962114
+  ],
+  "proposed_BA_95_CI": [
+    0.72428672592569,
+    0.8279327735212078
+  ],
+  "paired_BA_difference": 0.07859584803397524,
+  "paired_BA_difference_95_CI": [
+    0.009940346525785468,
+    0.16179926167929884
+  ],
+  "bootstrap": "Kişi grubu bazında eşleştirilmiş 1000 tekrar, tohum 0, yüzdelik yöntem"
+}
