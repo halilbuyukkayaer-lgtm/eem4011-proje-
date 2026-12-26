@@ -41,6 +41,7 @@ export APNEA_DATA_DIR=/verinin/tam/yolu
 .venv/bin/python denemeler/28_edr_kalite_agirlikli_fusion_test.py
 .venv/bin/python kod/11_juri_solunum_sekilleri.py
 .venv/bin/python kod/12_son_model_guven_araligi.py
+.venv/bin/python kod/13_makale_ilk_karsilastirma.py
 ```
 
 Ara hesap dosyaları `veri/`, yeni jüri şekilleri `sonuclar/` klasöründe oluşturulur. `data/`, `veri/` ve `.venv/` yereldir; GitHub'ın tarayıcıdan dosya yükleme ekranında bu klasörler seçilmez.
@@ -61,7 +62,11 @@ R tepeleri için 5–20 Hz, QRS alanı için 0,5–35 Hz süzme yolu kullanılm�
 
 Kişi bazlı beş katlı sınamada dört ritim özelliği **BA 0,702**, yalnız QRS alanı solunum özellikleri **BA 0,749**, ritim ve solunumun 11 özellikli birleşimi **BA 0,781 ve F1 0,738** vermiştir. `x01–x35` keşif testinde birleşik sistem **BA 0,836 ve F1 0,796** vermiştir; bu değer bağımsız doğrulama olarak sunulmaz.
 
-EKG türevli solunum, gerçek solunum kanalı bulunan sekiz kayıttaki 3.900 pencerede ayrıca denetlenmiştir. QRS alanı yönteminde ortanca mutlak korelasyon **0,483**, solunum hızı hatası **0,6 nefes/dakika** bulunmuştur. Kalite ağırlıklı alan ve eğim birleşimi korelasyonu **0,536** ve hatayı **0,4 nefes/dakika** yapmış, fakat apne sınıflandırmasında QRS alanını tek başına geçmemiştir.
+EKG türevli solunum, gerçek solunum kanalı bulunan sekiz kayıttaki 3.900 pencerede ayrıca denetlenmiştir. QRS alanı yönteminde göğüs ve karın çabası sinyallerinden yüksek olan mutlak korelasyonun ortancası **0,483**, bu iki sinyale göre daha küçük solunum hızı hatasının ortancası **0,6 nefes/dakika** bulunmuştur. Kalite ağırlıklı alan ve eğim birleşimi korelasyonu **0,536** ve hatayı **0,4 nefes/dakika** yapmış, fakat apne sınıflandırmasında QRS alanını tek başına geçmemiştir.
+
+## Makaledeki son ortak karşılaştırma
+
+RMSSD yalnız gerçekten ardışık geçerli R–R çiftleriyle hesaplandıktan sonra iki model aynı **16.029** geçerli dakikada ve aynı tahmini kişi gruplarına göre ayrılmış beş katta yeniden çalıştırılmıştır. Sınıflandırma hedefi dakika etiketidir; kişileri veya kadın ve erkek gruplarını sınıflandırmıyoruz. Dört ritim özellikli modelin dengeli doğruluğu **0,701971** (kişi grubu bootstrap yüzde 95 güven aralığı **0,596281–0,794481**), dört ritim ve yedi QRS alanı özelliğinin birlikte kullanıldığı modelinki **0,780567** (**0,724287–0,827933**) olmuştur. Eşleştirilmiş fark **0,078596** (**0,009940–0,161799**) olup özellik kümesinin aynı kayıtlarda seçilmiş olması nedeniyle doğrulayıcı üstünlük kanıtı sayılmaz. Tam sayılar `sonuclar/13_makale_ortak_karsilastirma.json` dosyasındadır; solunum karşılaştırmasının toplu çıktısı `sonuclar/26_edr_gercek_solunum_dogrulama_sonuc.json` dosyasındadır. Bu sonuç dosyaları ham EKG içermez.
 
 ## Yeni jüri şekilleri
 
