@@ -1,0 +1,64 @@
+{
+  "reference_records": [
+    "a01",
+    "a02",
+    "a03",
+    "a04",
+    "b01",
+    "c01",
+    "c02",
+    "c03"
+  ],
+  "window": "5 dakika, tüm dakikalar temiz",
+  "primary_metric": "Resp C veya Resp A ile ±10 s gecikmede en yüksek mutlak korelasyon",
+  "summary": {
+    "qrs_area": {
+      "windows": 3900,
+      "median_effort_corr": 0.4829207063009816,
+      "median_nasal_corr": 0.47902189237816395,
+      "median_rate_error_bpm": 0.6000000000000014,
+      "N_effort_corr": 0.5994587041360584,
+      "A_effort_corr": 0.38147758905983264
+    },
+    "qrs_peak_to_trough": {
+      "windows": 3900,
+      "median_effort_corr": 0.4747277532425973,
+      "median_nasal_corr": 0.4665861670204381,
+      "median_rate_error_bpm": 0.8000000000000007,
+      "N_effort_corr": 0.5572805224833431,
+      "A_effort_corr": 0.3786500812161224
+    },
+    "r_to_s": {
+      "windows": 3900,
+      "median_effort_corr": 0.4601701361604297,
+      "median_nasal_corr": 0.4476149829638366,
+      "median_rate_error_bpm": 1.0,
+      "N_effort_corr": 0.507387321487034,
+      "A_effort_corr": 0.38228787707597495
+    },
+    "slope_range": {
+      "windows": 3900,
+      "median_effort_corr": 0.46983808954158646,
+      "median_nasal_corr": 0.4672024482237058,
+      "median_rate_error_bpm": 0.8000000000000007,
+      "N_effort_corr": 0.5179637130553973,
+      "A_effort_corr": 0.4077058757615273
+    },
+    "qrs_pca": {
+      "windows": 3900,
+      "median_effort_corr": 0.171260393960253,
+      "median_nasal_corr": 0.15735914311035842,
+      "median_rate_error_bpm": 3.4000000000000004,
+      "N_effort_corr": 0.16155852527935824,
+      "A_effort_corr": 0.18059389401524836
+    }
+  },
+  "best_method_window_counts": {
+    "qrs_area": 1592,
+    "qrs_peak_to_trough": 988,
+    "r_to_s": 282,
+    "slope_range": 1027,
+    "qrs_pca": 11
+  },
+  "note": "Örtüşen pencereler bağımsız örnek değildir; sonuç yöntem doğrulaması içindir."
+}
